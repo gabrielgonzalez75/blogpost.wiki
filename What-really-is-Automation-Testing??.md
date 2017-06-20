@@ -35,7 +35,7 @@ This mean automation is the use of tools to execute the test cases.
  
     As you may not or you will find out, the real implementation of Automation testing is not easy and you need to be prepared, and before to start you need to decide some few things like define the process and the framework.
  
-### Automation Process
+#### Automation Process
  
 1. Select a tool to use during your implementation, this tool will be based on your needs, the best tool is the one that covers all your needs, from code, business complexity, etc.
 1. Define your scope to implement with automation testing, remember there are some test cases better to continue implementing manually, the other you can implement with Automation.
@@ -44,14 +44,14 @@ This mean automation is the use of tools to execute the test cases.
 1. Execute your test cases.
 1. Give proper maintenance to your test cases in order to continue having the expected results.
  
-### Automation Framework
+#### Automation Framework
  
 1. Your framework will help you to have a better implementation maintaining the consistency of your automated
 test cases.
 1. Less maintenance of code
 1. Improves re-usability
  
-### Best Practices
+#### Best Practices
  
     Is always recommended you understand what others already know, this way you will drive an easier road, if you see the others mistakes or lessons learned you will be more successful in your implementation, this is the reason you need to alto take in consideration to follow the best practices:
  
