@@ -9,8 +9,7 @@
  
 This mean automation is the use of tools to execute the test cases.
  
-    * Automation Software can also use test data to validate the systems to compare the actual results against
-the expected results.
+    * Automation Software can also use test data to validate the systems to compare the actual results against the expected results.
  
 ## What is the main propose of Automation testing?
  
@@ -81,7 +80,6 @@ test cases.
              Automation API Testing  60%
  
  
-    This scenario should be your main goal, you will have a real investment with your implementation effort if
-you achieve this proportion, now you have a more realistic plan to successfully implement your automation testing. 
+    This scenario should be your main goal, you will have a real investment with your implementation effort if you achieve this proportion, now you have a more realistic plan to successfully implement your automation testing. 
  
 
