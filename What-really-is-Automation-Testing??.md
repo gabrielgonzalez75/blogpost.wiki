@@ -1,7 +1,7 @@
  
  	We know that testing is something that helps us prove that our projects have the expected quality, but is very common to spend a lot of money doing manual testing. Is there another option to start reducing this cost and increasing the results without losing any the level of quality?
  
-    The answer to that is to implement Automation Testing. But what really is Automation Testing? ow can I implement it?
+    The answer to that is to implement Automation Testing. But what really is Automation Testing? how can I implement it?
  
 ## First of all, we need to start saying what is not Automation Testing?
  
