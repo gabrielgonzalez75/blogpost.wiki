@@ -6,8 +6,8 @@
 ## First of all, we need to start saying what is not Automation Testing?
  
     * All work done by a person in front of a computer, whether they are executing test cases and identifying/reporting bugs, that is not automation.
- 
-This mean automation is the use of tools to execute the test cases.Automation Software can also use test data to validate the systems to compare the actual results against the expected results.
+
+    This mean automation is the use of tools to execute the test cases.Automation Software can also use test data to validate the systems to compare the actual results against the expected results.
  
 ## What is the main propose of Automation testing?
  
